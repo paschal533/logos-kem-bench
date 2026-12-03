@@ -1,0 +1,155 @@
+Configuration info
+==================
+Target platform:  x86_64-Linux-6.6.87.2-microsoft-standard-WSL2
+Compiler:         gcc (14.2.0)
+Compile options:  [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       
+OpenSSL enabled:  No
+AES:              NI
+SHA-2:            C
+SHA-3:            AVX2
+OQS build flags:  OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3
+Speed test
+==========
+Started at 2026-12-03 15:03:00
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | CPU cycles: mean          | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+Classic-McEliece-460896f             |            |                |                 |            |                           |           
+keygen                               |         16 |          2.023 |      126445.625 |  12708.258 |                 266994449 |   26834087
+encaps                               |      51896 |          2.000 |          38.539 |    166.062 |                     81269 |     350674
+decaps                               |      19414 |          2.000 |         103.019 |     22.350 |                    217403 |      47133
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |     120843 |          2.000 |          16.550 |      7.969 |                     34868 |      16657
+encaps                               |     115159 |          2.001 |          17.378 |     47.285 |                     36620 |      99834
+decaps                               |      91767 |          2.000 |          21.794 |     40.335 |                     45947 |      85161
+ML-KEM-1024                          |            |                |                 |            |                           |           
+keygen                               |      75532 |          2.000 |          26.479 |     35.720 |                     55812 |      75384
+encaps                               |      79714 |          2.000 |          25.090 |     65.367 |                     52909 |     138030
+decaps                               |      62088 |          2.000 |          32.213 |     14.795 |                     67928 |      30839
+Ended at 2026-12-03 15:03:18
+Configuration info
+==================
+Target platform:  x86_64-Linux-6.6.87.2-microsoft-standard-WSL2
+Compiler:         gcc (14.2.0)
+Compile options:  [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       
+OpenSSL enabled:  No
+AES:              NI
+SHA-2:            C
+SHA-3:            AVX2
+OQS build flags:  OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3
+Speed test
+==========
+Started at 2026-12-03 15:03:18
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | CPU cycles: mean          | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+Classic-McEliece-460896f             |            |                |                 |            |                           |           
+keygen                               |         12 |          2.059 |      171623.917 |  17202.838 |                 362837116 |   36146134
+encaps                               |      49034 |          2.000 |          40.788 |     71.798 |                     86012 |     151599
+decaps                               |      22904 |          2.000 |          87.322 |     17.412 |                    184310 |      36702
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |     153392 |          2.000 |          13.039 |      4.740 |                     27478 |       9908
+encaps                               |     139891 |          2.000 |          14.297 |     40.605 |                     30132 |      85729
+decaps                               |     118473 |          2.000 |          16.882 |     10.291 |                     35592 |      21696
+ML-KEM-1024                          |            |                |                 |            |                           |           
+keygen                               |     109659 |          2.000 |          18.238 |      4.079 |                     38456 |       8513
+encaps                               |      94040 |          2.000 |          21.268 |     46.537 |                     44846 |      98257
+decaps                               |      69949 |          2.000 |          28.593 |     13.617 |                     60305 |      28680
+Ended at 2026-12-03 15:03:37
+Configuration info
+==================
+Target platform:  x86_64-Linux-6.6.87.2-microsoft-standard-WSL2
+Compiler:         gcc (14.2.0)
+Compile options:  [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       
+OpenSSL enabled:  No
+AES:              NI
+SHA-2:            C
+SHA-3:            AVX2
+OQS build flags:  OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3
+Speed test
+==========
+Started at 2026-12-03 15:03:37
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | CPU cycles: mean          | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+Classic-McEliece-460896f             |            |                |                 |            |                           |           
+keygen                               |         14 |          2.001 |      142905.357 |  12145.899 |                 301787252 |   25649082
+encaps                               |      44525 |          2.000 |          44.919 |     84.253 |                     94720 |     177902
+decaps                               |      19789 |          2.000 |         101.069 |     20.966 |                    213329 |      44221
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |     123927 |          2.000 |          16.139 |      7.362 |                     34010 |      15499
+encaps                               |     113015 |          2.000 |          17.697 |     69.131 |                     37290 |     145976
+decaps                               |      95725 |          2.000 |          20.893 |      6.371 |                     44047 |      13364
+ML-KEM-1024                          |            |                |                 |            |                           |           
+keygen                               |      85351 |          2.000 | 216128036856177.656 | 63141205814511184.000 |                     49438 |      73719
+encaps                               |      76231 |          2.000 |          26.236 |     72.083 |                     55306 |     152212
+decaps                               |      75981 |          2.000 |          26.323 |      8.040 |                     55514 |      16920
+Ended at 2026-12-03 15:03:55
+Configuration info
+==================
+Target platform:  x86_64-Linux-6.6.87.2-microsoft-standard-WSL2
+Compiler:         gcc (14.2.0)
+Compile options:  [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       
+OpenSSL enabled:  No
+AES:              NI
+SHA-2:            C
+SHA-3:            AVX2
+OQS build flags:  OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3
+Speed test
+==========
+Started at 2026-12-03 15:03:55
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | CPU cycles: mean          | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+Classic-McEliece-460896f             |            |                |                 |            |                           |           
+keygen                               |         19 |          2.108 |      110952.211 |   8226.545 |                 234308766 |   17372256
+encaps                               |      54782 |          2.000 |          36.508 |     17.697 |                     76983 |      37329
+decaps                               |      23489 |          2.000 |          85.148 |     15.045 |                    179735 |      31723
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |     155202 |          2.000 |          12.886 |      5.879 |                     27158 |      12358
+encaps                               |     143216 |          2.000 |          13.965 |     52.174 |                     29432 |     110175
+decaps                               |     100336 |          2.000 |          19.933 |     15.722 |                     42026 |      33125
+ML-KEM-1024                          |            |                |                 |            |                           |           
+keygen                               |      88220 |          2.000 |          22.671 |      7.356 |                     47808 |      15475
+encaps                               |      76883 |          2.000 |          26.014 |     63.650 |                     54858 |     134399
+decaps                               |      66076 |          2.000 |          30.269 |     10.343 |                     63847 |      21787
+Ended at 2026-12-03 15:04:13
+Configuration info
+==================
+Target platform:  x86_64-Linux-6.6.87.2-microsoft-standard-WSL2
+Compiler:         gcc (14.2.0)
+Compile options:  [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       
+OpenSSL enabled:  No
+AES:              NI
+SHA-2:            C
+SHA-3:            AVX2
+OQS build flags:  OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3
+Speed test
+==========
+Started at 2026-12-03 15:04:13
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | CPU cycles: mean          | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+Classic-McEliece-460896f             |            |                |                 |            |                           |           
+keygen                               |         15 |          2.058 |      137178.000 |   8449.535 |                 289692185 |   17843169
+encaps                               |      45042 |          2.000 |          44.404 |     73.137 |                     93638 |     154422
+decaps                               |      18919 |          2.000 |         105.718 |     32.085 |                    223130 |      67687
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |     118795 |          2.000 | 155282158960491.469 | 53520333827509872.000 |                     35509 |      25201
+encaps                               |      97045 |          2.000 |          20.609 |     28.096 |                     43418 |      59296
+decaps                               |     110585 |          2.000 |          18.086 |      6.353 |                     38133 |      13363
+ML-KEM-1024                          |            |                |                 |            |                           |           
+keygen                               |     106060 |          2.000 |          18.857 |      7.591 |                     39756 |      15981
+encaps                               |      84856 |          2.000 |          23.570 |     18.522 |                     49682 |      39081
+decaps                               |      67028 |          2.000 |          29.839 |     31.509 |                     62927 |      66493
+Ended at 2026-12-03 15:04:31

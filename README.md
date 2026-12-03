@@ -1,8 +1,13 @@
 # logos-kem-bench
 
-What a post-quantum KEM would cost where the Logos stack encrypts to a node's long-term public key:
-Blend layer encryption, Sphinx hops in the Mix protocol, and private-account outputs. These are
-primitive costs applied to the published format sizes. No Logos code is run here.
+What a post-quantum KEM would cost where the Logos stack encrypts to a node's long-term public key
+with X25519 today: Blend layer encryption and Sphinx hops in the Mix protocol. These are primitive
+costs applied to the published format sizes. No Logos code is run here.
+
+Correction, 3 December 2026: the first version of this file also listed private-account outputs
+in the Logos Execution Zone. That was taken from a stale specification. The implementation has
+used ML-KEM-768 there since June 2026 (logos-blockchain/logos-execution-zone PR 474), so the
+table below does not describe a change to it.
 
 Context: [logos-co/logos-lips#577](https://github.com/logos-co/logos-lips/issues/577).
 
@@ -49,14 +54,32 @@ record). The 32-byte X25519 share each format already carries is not counted as 
 - Classic McEliece has the only ciphertext small enough for Sphinx, at the price of a 524 kB key
   and the decapsulation time below.
 
+## Optimised implementations
+
+The Classic McEliece time above is that of portable code. `results/liboqs-linux-avx2-speed-kem-2026-12-03.txt`
+is liboqs 0.16.0 built for Linux (gcc 14.2, in Docker on the same CPU) with its AVX2 code enabled.
+Mean time per operation in each of five 2-second runs, median of the five and range:
+
+| | Encapsulation | Decapsulation |
+|---|---:|---:|
+| Classic McEliece 460896f | 41 us (37-45) | 101 us (85-106) |
+| ML-KEM-768 | 17 us (14-21) | 20 us (17-22) |
+| ML-KEM-1024 | 25 us (21-26) | 30 us (26-32) |
+
+So with AVX2 a Classic McEliece decapsulation costs about 0.1 ms, not 28 ms, and 124 of them per
+round cost about 13 ms. Its time is not the obstacle; the 524 kB key is. These are a different
+library, compiler and operating system from the Rust table, so compare within each table only.
+Two key generation rows in the raw file hold a nonsense mean from a clock jump in the virtual
+machine; they are not used here.
+
 ## Limits
 
 - One machine, one thread, Windows 11, Rust 1.95.0.
 - The times for HQC, FrodoKEM and Classic McEliece come from pure Rust crates of uneven maturity
   (`hqc-kem` is a release candidate). They are not the schemes' best.
 - `results/liboqs-speed-kem-2026-12-03.txt` is liboqs 0.16.0 on the same machine, portable C only
-  (gcc 16.1, no AVX2 variant on this platform): Classic McEliece 460896f decapsulation about 39 ms,
-  ML-KEM-768 decapsulation about 55 us. No AVX2 build of Classic McEliece was measured.
+  (Windows, gcc 16.1, no AVX2 variant on this platform): Classic McEliece 460896f decapsulation
+  about 39 ms, ML-KEM-768 decapsulation about 55 us.
 - The Blend column assumes one ciphertext per layer. If the public header needs one as well, it is
   four per message.
 - Whether a service declaration can carry a key of hundreds of kB was not checked.
