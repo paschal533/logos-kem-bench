@@ -1,0 +1,1537 @@
+{
+  "candidates": [
+    {
+      "ciphertextBytes": 32,
+      "decapOverHybrid768": {
+        "median": 0.32946217885624873,
+        "range": [
+          0.3287758678980053,
+          0.3298070939639079
+        ]
+      },
+      "decapOverX25519": {
+        "median": 1.0,
+        "range": [
+          1.0,
+          1.0
+        ]
+      },
+      "decapUs": {
+        "median": 53.199999999999996,
+        "range": [
+          53.1,
+          54.4
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 0.47768361581920904,
+        "range": [
+          0.47509851545001425,
+          0.48157148587804766
+        ]
+      },
+      "encapOverX25519": {
+        "median": 1.0,
+        "range": [
+          1.0,
+          1.0
+        ]
+      },
+      "encapUs": {
+        "median": 77.6,
+        "range": [
+          76.10000000000001,
+          79.30000000000001
+        ]
+      },
+      "family": "classical",
+      "keygenUs": {
+        "median": 23.15,
+        "range": [
+          22.299999999999997,
+          24.9
+        ]
+      },
+      "name": "X25519",
+      "perPass": [
+        {
+          "decapOverHybrid768": 0.3294699605153718,
+          "decapOverX25519": 1.0,
+          "decapUs": 53.1,
+          "encapOverHybrid768": 0.47509851545001425,
+          "encapOverX25519": 1.0,
+          "encapUs": 76.10000000000001,
+          "keygenUs": 23.35
+        },
+        {
+          "decapOverHybrid768": 0.32935209883060046,
+          "decapOverX25519": 1.0,
+          "decapUs": 53.199999999999996,
+          "encapOverHybrid768": 0.47768361581920904,
+          "encapOverX25519": 1.0,
+          "encapUs": 77.6,
+          "keygenUs": 23.15
+        },
+        {
+          "decapOverHybrid768": 0.32946217885624873,
+          "decapOverX25519": 1.0,
+          "decapUs": 53.199999999999996,
+          "encapOverHybrid768": 0.48157148587804766,
+          "encapOverX25519": 1.0,
+          "encapUs": 79.2,
+          "keygenUs": 23.1
+        },
+        {
+          "decapOverHybrid768": 0.3298070939639079,
+          "decapOverX25519": 1.0,
+          "decapUs": 54.4,
+          "encapOverHybrid768": 0.4800356262617317,
+          "encapOverX25519": 1.0,
+          "encapUs": 79.30000000000001,
+          "keygenUs": 24.9
+        },
+        {
+          "decapOverHybrid768": 0.3287758678980053,
+          "decapOverX25519": 1.0,
+          "decapUs": 53.1,
+          "encapOverHybrid768": 0.47559359788796307,
+          "encapOverX25519": 1.0,
+          "encapUs": 76.65,
+          "keygenUs": 22.299999999999997
+        }
+      ],
+      "publicKeyBytes": 32
+    },
+    {
+      "ciphertextBytes": 1088,
+      "decapOverHybrid768": {
+        "median": 0.6377554859495184,
+        "range": [
+          0.6375364114323371,
+          0.6388206909862961
+        ]
+      },
+      "decapOverX25519": {
+        "median": 1.9324324324324325,
+        "range": [
+          1.9307615544163113,
+          1.9355844061006908
+        ]
+      },
+      "decapUs": {
+        "median": 103.4,
+        "range": [
+          102.80000000000001,
+          105.1
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 0.5057447512624573,
+        "range": [
+          0.5020835889778967,
+          0.5073102996568628
+        ]
+      },
+      "encapOverX25519": {
+        "median": 1.060461715703651,
+        "range": [
+          1.0591966467351357,
+          1.0633491374826773
+        ]
+      },
+      "encapUs": {
+        "median": 81.60000000000001,
+        "range": [
+          80.35,
+          82.3
+        ]
+      },
+      "family": "module lattice",
+      "keygenUs": {
+        "median": 79.3,
+        "range": [
+          77.65,
+          82.5
+        ]
+      },
+      "name": "ML-KEM-768",
+      "perPass": [
+        {
+          "decapOverHybrid768": 0.6377554859495184,
+          "decapOverX25519": 1.9324324324324325,
+          "decapUs": 102.80000000000001,
+          "encapOverHybrid768": 0.5049206788807201,
+          "encapOverX25519": 1.0591966467351357,
+          "encapUs": 81.19999999999999,
+          "keygenUs": 79.3
+        },
+        {
+          "decapOverHybrid768": 0.637662645456345,
+          "decapOverX25519": 1.9327708750598205,
+          "decapUs": 103.4,
+          "encapOverHybrid768": 0.5073102996568628,
+          "encapOverX25519": 1.0633491374826773,
+          "encapUs": 81.60000000000001,
+          "keygenUs": 78.85
+        },
+        {
+          "decapOverHybrid768": 0.638203512465713,
+          "decapOverX25519": 1.9307615544163113,
+          "decapUs": 103.45,
+          "encapOverHybrid768": 0.5066226064440685,
+          "encapOverX25519": 1.0607458610684417,
+          "encapUs": 81.89999999999999,
+          "keygenUs": 82.5
+        },
+        {
+          "decapOverHybrid768": 0.6388206909862961,
+          "decapOverX25519": 1.9309322611421562,
+          "decapUs": 105.1,
+          "encapOverHybrid768": 0.5057447512624573,
+          "encapOverX25519": 1.0602023457784941,
+          "encapUs": 82.3,
+          "keygenUs": 80.69999999999999
+        },
+        {
+          "decapOverHybrid768": 0.6375364114323371,
+          "decapOverX25519": 1.9355844061006908,
+          "decapUs": 102.85,
+          "encapOverHybrid768": 0.5020835889778967,
+          "encapOverX25519": 1.060461715703651,
+          "encapUs": 80.35,
+          "keygenUs": 77.65
+        }
+      ],
+      "publicKeyBytes": 1184
+    },
+    {
+      "ciphertextBytes": 1568,
+      "decapOverHybrid768": {
+        "median": 0.8991108666060719,
+        "range": [
+          0.895978349518246,
+          0.8998410885612377
+        ]
+      },
+      "decapOverX25519": {
+        "median": 2.7232840485635292,
+        "range": [
+          2.7191326439967307,
+          2.7286742767230248
+        ]
+      },
+      "decapUs": {
+        "median": 145.20000000000002,
+        "range": [
+          144.45,
+          147.95
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 0.7286148384965445,
+        "range": [
+          0.7229675806329504,
+          0.7303725428499419
+        ]
+      },
+      "encapOverX25519": {
+        "median": 1.528841014894305,
+        "range": [
+          1.5253446434639095,
+          1.5345457215913263
+        ]
+      },
+      "encapUs": {
+        "median": 116.7,
+        "range": [
+          115.89999999999999,
+          118.45
+        ]
+      },
+      "family": "module lattice",
+      "keygenUs": {
+        "median": 114.65,
+        "range": [
+          113.85,
+          120.3
+        ]
+      },
+      "name": "ML-KEM-1024",
+      "perPass": [
+        {
+          "decapOverHybrid768": 0.8991466638267164,
+          "decapOverX25519": 2.719658001572895,
+          "decapUs": 144.55,
+          "encapOverHybrid768": 0.7290581979018629,
+          "encapOverX25519": 1.5299236954613664,
+          "encapUs": 116.05000000000001,
+          "keygenUs": 114.5
+        },
+        {
+          "decapOverHybrid768": 0.8991108666060719,
+          "decapOverX25519": 2.724559232910609,
+          "decapUs": 147.4,
+          "encapOverHybrid768": 0.7303725428499419,
+          "encapOverX25519": 1.5345457215913263,
+          "encapUs": 118.05,
+          "keygenUs": 113.85
+        },
+        {
+          "decapOverHybrid768": 0.8988707248653047,
+          "decapOverX25519": 2.7286742767230248,
+          "decapUs": 145.20000000000002,
+          "encapOverHybrid768": 0.7282643232929669,
+          "encapOverX25519": 1.5253446434639095,
+          "encapUs": 116.7,
+          "keygenUs": 120.3
+        },
+        {
+          "decapOverHybrid768": 0.8998410885612377,
+          "decapOverX25519": 2.7232840485635292,
+          "decapUs": 147.95,
+          "encapOverHybrid768": 0.7286148384965445,
+          "encapOverX25519": 1.528841014894305,
+          "encapUs": 118.45,
+          "keygenUs": 117.94999999999999
+        },
+        {
+          "decapOverHybrid768": 0.895978349518246,
+          "decapOverX25519": 2.7191326439967307,
+          "decapUs": 144.45,
+          "encapOverHybrid768": 0.7229675806329504,
+          "encapOverX25519": 1.5277787017989233,
+          "encapUs": 115.89999999999999,
+          "keygenUs": 114.65
+        }
+      ],
+      "publicKeyBytes": 1568
+    },
+    {
+      "ciphertextBytes": 15792,
+      "decapOverHybrid768": {
+        "median": 61.67345070743569,
+        "range": [
+          61.32228372633798,
+          61.69906267977388
+        ]
+      },
+      "decapOverX25519": {
+        "median": 186.37194067473695,
+        "range": [
+          185.90163350767585,
+          186.63816930137688
+        ]
+      },
+      "decapUs": {
+        "median": 9991.65,
+        "range": [
+          9858.35,
+          10100.650000000001
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 62.38158098847733,
+        "range": [
+          61.9019453331405,
+          62.51534548576091
+        ]
+      },
+      "encapOverX25519": {
+        "median": 131.1220842445069,
+        "range": [
+          130.16450863312633,
+          131.30454685128456
+        ]
+      },
+      "encapUs": {
+        "median": 9951.4,
+        "range": [
+          9893.600000000002,
+          10130.400000000001
+        ]
+      },
+      "family": "unstructured lattice",
+      "keygenUs": {
+        "median": 6715.35,
+        "range": [
+          6510.0,
+          6957.4
+        ]
+      },
+      "name": "FrodoKEM-976-SHAKE",
+      "perPass": [
+        {
+          "decapOverHybrid768": 61.69906267977388,
+          "decapOverX25519": 186.37194067473695,
+          "decapUs": 9922.25,
+          "encapOverHybrid768": 62.428526934838864,
+          "encapOverX25519": 131.12927866460404,
+          "encapUs": 9921.8,
+          "keygenUs": 6715.35
+        },
+        {
+          "decapOverHybrid768": 61.67345070743569,
+          "decapOverX25519": 186.4476382430064,
+          "decapUs": 10080.2,
+          "encapOverHybrid768": 62.51534548576091,
+          "encapOverX25519": 131.30454685128456,
+          "encapUs": 10125.1,
+          "keygenUs": 6554.85
+        },
+        {
+          "decapOverHybrid768": 61.68857972514519,
+          "decapOverX25519": 186.63816930137688,
+          "decapUs": 9991.65,
+          "encapOverHybrid768": 62.10191192279808,
+          "encapOverX25519": 130.16450863312633,
+          "encapUs": 9951.4,
+          "keygenUs": 6957.4
+        },
+        {
+          "decapOverHybrid768": 61.63971680397518,
+          "decapOverX25519": 186.35637346608746,
+          "decapUs": 10100.650000000001,
+          "encapOverHybrid768": 62.38158098847733,
+          "encapOverX25519": 131.1220842445069,
+          "encapUs": 10130.400000000001,
+          "keygenUs": 6730.4
+        },
+        {
+          "decapOverHybrid768": 61.32228372633798,
+          "decapOverX25519": 185.90163350767585,
+          "decapUs": 9858.35,
+          "encapOverHybrid768": 61.9019453331405,
+          "encapOverX25519": 130.9183854853626,
+          "encapUs": 9893.600000000002,
+          "keygenUs": 6510.0
+        }
+      ],
+      "publicKeyBytes": 15632
+    },
+    {
+      "ciphertextBytes": 8978,
+      "decapOverHybrid768": {
+        "median": 11.744576654863565,
+        "range": [
+          11.719625592945821,
+          11.767253907343395
+        ]
+      },
+      "decapOverX25519": {
+        "median": 35.55250995326294,
+        "range": [
+          35.522178660953585,
+          35.70407651029946
+        ]
+      },
+      "decapUs": {
+        "median": 1926.0500000000002,
+        "range": [
+          1885.6999999999998,
+          1930.9
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 7.6994121305997,
+        "range": [
+          7.681372549019607,
+          7.721221269964939
+        ]
+      },
+      "encapOverX25519": {
+        "median": 16.196751352953104,
+        "range": [
+          16.05439772975194,
+          16.25884532134532
+        ]
+      },
+      "encapUs": {
+        "median": 1236.0,
+        "range": [
+          1228.2,
+          1250.0
+        ]
+      },
+      "family": "codes (quasi-cyclic)",
+      "keygenUs": {
+        "median": 646.7,
+        "range": [
+          620.65,
+          760.2
+        ]
+      },
+      "name": "HQC-192",
+      "perPass": [
+        {
+          "decapOverHybrid768": 11.767253907343395,
+          "decapOverX25519": 35.55104791299744,
+          "decapUs": 1885.6999999999998,
+          "encapOverHybrid768": 7.721221269964939,
+          "encapOverX25519": 16.25884532134532,
+          "encapUs": 1236.0,
+          "keygenUs": 646.7
+        },
+        {
+          "decapOverHybrid768": 11.742332579887428,
+          "decapOverX25519": 35.55250995326294,
+          "decapUs": 1926.7,
+          "encapOverHybrid768": 7.7206889150538425,
+          "encapOverX25519": 16.196751352953104,
+          "encapUs": 1244.5,
+          "keygenUs": 630.95
+        },
+        {
+          "decapOverHybrid768": 11.764273070662053,
+          "decapOverX25519": 35.70407651029946,
+          "decapUs": 1926.0500000000002,
+          "encapOverHybrid768": 7.699066156438482,
+          "encapOverX25519": 16.05439772975194,
+          "encapUs": 1228.2,
+          "keygenUs": 760.2
+        },
+        {
+          "decapOverHybrid768": 11.744576654863565,
+          "decapOverX25519": 35.559002143367465,
+          "decapUs": 1930.9,
+          "encapOverHybrid768": 7.6994121305997,
+          "encapOverX25519": 16.146958177689882,
+          "encapUs": 1250.0,
+          "keygenUs": 650.8000000000001
+        },
+        {
+          "decapOverHybrid768": 11.719625592945821,
+          "decapOverX25519": 35.522178660953585,
+          "decapUs": 1892.9,
+          "encapOverHybrid768": 7.681372549019607,
+          "encapOverX25519": 16.21060090702948,
+          "encapUs": 1228.4499999999998,
+          "keygenUs": 620.65
+        }
+      ],
+      "publicKeyBytes": 4514
+    },
+    {
+      "ciphertextBytes": 156,
+      "decapOverHybrid768": {
+        "median": 176.93270104497955,
+        "range": [
+          176.65883422463168,
+          177.10093936592108
+        ]
+      },
+      "decapOverX25519": {
+        "median": 535.5294566544567,
+        "range": [
+          535.0202516000388,
+          536.39751984127
+        ]
+      },
+      "decapUs": {
+        "median": 28517.65,
+        "range": [
+          28394.25,
+          29085.550000000003
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 0.40937701481462807,
+        "range": [
+          0.4071364529234065,
+          0.41659092338398696
+        ]
+      },
+      "encapOverX25519": {
+        "median": 0.8495222944836944,
+        "range": [
+          0.8350340136054422,
+          0.8638157894736842
+        ]
+      },
+      "encapUs": {
+        "median": 67.7,
+        "range": [
+          67.2,
+          68.2
+        ]
+      },
+      "family": "codes (Goppa)",
+      "keygenUs": {
+        "median": 198251.75,
+        "range": [
+          194988.25,
+          204435.7
+        ]
+      },
+      "name": "Classic-McEliece-460896f",
+      "perPass": [
+        {
+          "decapOverHybrid768": 176.96106552019398,
+          "decapOverX25519": 535.0202516000388,
+          "decapUs": 28394.25,
+          "encapOverHybrid768": 0.41659092338398696,
+          "encapOverX25519": 0.8638157894736842,
+          "encapUs": 67.89999999999999,
+          "keygenUs": 198251.75
+        },
+        {
+          "decapOverHybrid768": 176.7460983587793,
+          "decapOverX25519": 535.6302455165476,
+          "decapUs": 28576.75,
+          "encapOverHybrid768": 0.40932016873509813,
+          "encapOverX25519": 0.8495222944836944,
+          "encapUs": 68.2,
+          "keygenUs": 198941.89999999997
+        },
+        {
+          "decapOverHybrid768": 176.93270104497955,
+          "decapOverX25519": 535.4930555555555,
+          "decapUs": 28517.65,
+          "encapOverHybrid768": 0.40937701481462807,
+          "encapOverX25519": 0.8350340136054422,
+          "encapUs": 67.65,
+          "keygenUs": 196121.85
+        },
+        {
+          "decapOverHybrid768": 177.10093936592108,
+          "decapOverX25519": 536.39751984127,
+          "decapUs": 29085.550000000003,
+          "encapOverHybrid768": 0.4071364529234065,
+          "encapOverX25519": 0.8402190938173395,
+          "encapUs": 67.2,
+          "keygenUs": 204435.7
+        },
+        {
+          "decapOverHybrid768": 176.65883422463168,
+          "decapOverX25519": 535.5294566544567,
+          "decapUs": 28404.8,
+          "encapOverHybrid768": 0.4142396162116234,
+          "encapOverX25519": 0.8609468399102838,
+          "encapUs": 67.7,
+          "keygenUs": 194988.25
+        }
+      ],
+      "publicKeyBytes": 524160
+    },
+    {
+      "ciphertextBytes": 1120,
+      "decapOverHybrid768": {
+        "median": 1.5853561631950779,
+        "range": [
+          1.5818512225907417,
+          1.5882174037498211
+        ]
+      },
+      "decapOverX25519": {
+        "median": 4.806967550533727,
+        "range": [
+          4.796745259318533,
+          4.814850358202959
+        ]
+      },
+      "decapUs": {
+        "median": 256.1,
+        "range": [
+          254.95000000000002,
+          260.95
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 1.043416543733481,
+        "range": [
+          1.040919999452239,
+          1.046222359150296
+        ]
+      },
+      "encapOverX25519": {
+        "median": 2.1826899905502257,
+        "range": [
+          2.1706290041693643,
+          2.202071456979981
+        ]
+      },
+      "encapUs": {
+        "median": 167.3,
+        "range": [
+          166.7,
+          169.85000000000002
+        ]
+      },
+      "family": "classical + module lattice",
+      "keygenUs": {
+        "median": 115.94999999999999,
+        "range": [
+          112.4,
+          116.75
+        ]
+      },
+      "name": "X-Wing (crate)",
+      "perPass": [
+        {
+          "decapOverHybrid768": 1.5882174037498211,
+          "decapOverX25519": 4.814850358202959,
+          "decapUs": 255.64999999999998,
+          "encapOverHybrid768": 1.046222359150296,
+          "encapOverX25519": 2.202071456979981,
+          "encapUs": 166.89999999999998,
+          "keygenUs": 115.94999999999999
+        },
+        {
+          "decapOverHybrid768": 1.58542245810581,
+          "decapOverX25519": 4.806967550533727,
+          "decapUs": 256.1,
+          "encapOverHybrid768": 1.040919999452239,
+          "encapOverX25519": 2.1826899905502257,
+          "encapUs": 167.3,
+          "keygenUs": 116.75
+        },
+        {
+          "decapOverHybrid768": 1.5853561631950779,
+          "decapOverX25519": 4.8109514598876295,
+          "decapUs": 257.70000000000005,
+          "encapOverHybrid768": 1.043436606155566,
+          "encapOverX25519": 2.1706290041693643,
+          "encapUs": 167.3,
+          "keygenUs": 114.30000000000001
+        },
+        {
+          "decapOverHybrid768": 1.5821123671808384,
+          "decapOverX25519": 4.796745259318533,
+          "decapUs": 260.95,
+          "encapOverHybrid768": 1.043416543733481,
+          "encapOverX25519": 2.178170456976309,
+          "encapUs": 169.85000000000002,
+          "keygenUs": 116.0
+        },
+        {
+          "decapOverHybrid768": 1.5818512225907417,
+          "decapOverX25519": 4.79924670433145,
+          "decapUs": 254.95000000000002,
+          "encapOverHybrid768": 1.0426733647285291,
+          "encapOverX25519": 2.1856131567614123,
+          "encapUs": 166.7,
+          "keygenUs": 112.4
+        }
+      ],
+      "publicKeyBytes": 1216
+    },
+    {
+      "ciphertextBytes": 1120,
+      "decapOverHybrid768": {
+        "median": 1.0,
+        "range": [
+          1.0,
+          1.0
+        ]
+      },
+      "decapOverX25519": {
+        "median": 3.03524979655894,
+        "range": [
+          3.0320754716981133,
+          3.0415860735009668
+        ]
+      },
+      "decapUs": {
+        "median": 161.85000000000002,
+        "range": [
+          160.9,
+          163.85000000000002
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 1.0,
+        "range": [
+          1.0,
+          1.0
+        ]
+      },
+      "encapOverX25519": {
+        "median": 2.0934365688866508,
+        "range": [
+          2.076535630673875,
+          2.104826617752272
+        ]
+      },
+      "encapUs": {
+        "median": 160.45,
+        "range": [
+          159.5,
+          162.75
+        ]
+      },
+      "family": "classical + module lattice",
+      "keygenUs": {
+        "median": 96.94999999999999,
+        "range": [
+          94.4,
+          98.9
+        ]
+      },
+      "name": "X25519 + ML-KEM-768",
+      "perPass": [
+        {
+          "decapOverHybrid768": 1.0,
+          "decapOverX25519": 3.0351781062407976,
+          "decapUs": 160.9,
+          "encapOverHybrid768": 1.0,
+          "encapOverX25519": 2.104826617752272,
+          "encapUs": 159.5,
+          "keygenUs": 98.9
+        },
+        {
+          "decapOverHybrid768": 1.0,
+          "decapOverX25519": 3.0362642966416553,
+          "decapUs": 161.85000000000002,
+          "encapOverHybrid768": 1.0,
+          "encapOverX25519": 2.0934365688866508,
+          "encapUs": 160.45,
+          "keygenUs": 97.5
+        },
+        {
+          "decapOverHybrid768": 1.0,
+          "decapOverX25519": 3.03524979655894,
+          "decapUs": 162.05,
+          "encapOverHybrid768": 1.0,
+          "encapOverX25519": 2.076535630673875,
+          "encapUs": 160.65,
+          "keygenUs": 94.9
+        },
+        {
+          "decapOverHybrid768": 1.0,
+          "decapOverX25519": 3.0320754716981133,
+          "decapUs": 163.85000000000002,
+          "encapOverHybrid768": 1.0,
+          "encapOverX25519": 2.083178844372874,
+          "encapUs": 162.75,
+          "keygenUs": 96.94999999999999
+        },
+        {
+          "decapOverHybrid768": 1.0,
+          "decapOverX25519": 3.0415860735009668,
+          "decapUs": 161.4,
+          "encapOverHybrid768": 1.0,
+          "encapOverX25519": 2.1026356487357933,
+          "encapUs": 160.1,
+          "keygenUs": 94.4
+        }
+      ],
+      "publicKeyBytes": 1216
+    },
+    {
+      "ciphertextBytes": 1600,
+      "decapOverHybrid768": {
+        "median": 1.277392555506907,
+        "range": [
+          1.2754469239251043,
+          1.2795149968091897
+        ]
+      },
+      "decapOverX25519": {
+        "median": 3.8789336682685303,
+        "range": [
+          3.874997723555915,
+          3.888035944551902
+        ]
+      },
+      "decapUs": {
+        "median": 206.4,
+        "range": [
+          205.25,
+          210.0
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 1.2182066200269082,
+        "range": [
+          1.2162246884735204,
+          1.220594728347766
+        ]
+      },
+      "encapOverX25519": {
+        "median": 2.5694792455427824,
+        "range": [
+          2.5385841758779053,
+          2.576554960193628
+        ]
+      },
+      "encapUs": {
+        "median": 196.25,
+        "range": [
+          194.55,
+          199.35
+        ]
+      },
+      "family": "classical + module lattice",
+      "keygenUs": {
+        "median": 137.45,
+        "range": [
+          132.89999999999998,
+          139.25
+        ]
+      },
+      "name": "X25519 + ML-KEM-1024",
+      "perPass": [
+        {
+          "decapOverHybrid768": 1.2795149968091897,
+          "decapOverX25519": 3.888035944551902,
+          "decapUs": 205.70000000000002,
+          "encapOverHybrid768": 1.220594728347766,
+          "encapOverX25519": 2.576554960193628,
+          "encapUs": 195.64999999999998,
+          "keygenUs": 138.1
+        },
+        {
+          "decapOverHybrid768": 1.2767917970708766,
+          "decapOverX25519": 3.8789336682685303,
+          "decapUs": 206.4,
+          "encapOverHybrid768": 1.2162246884735204,
+          "encapOverX25519": 2.5720271348762966,
+          "encapUs": 196.35000000000002,
+          "keygenUs": 136.75
+        },
+        {
+          "decapOverHybrid768": 1.278496699641773,
+          "decapOverX25519": 3.8849579152107685,
+          "decapUs": 207.2,
+          "encapOverHybrid768": 1.2191986056734665,
+          "encapOverX25519": 2.5385841758779053,
+          "encapUs": 196.25,
+          "keygenUs": 139.25
+        },
+        {
+          "decapOverHybrid768": 1.277392555506907,
+          "decapOverX25519": 3.878582898676712,
+          "decapUs": 210.0,
+          "encapOverHybrid768": 1.2182066200269082,
+          "encapOverX25519": 2.548297998324716,
+          "encapUs": 199.35,
+          "keygenUs": 137.45
+        },
+        {
+          "decapOverHybrid768": 1.2754469239251043,
+          "decapOverX25519": 3.874997723555915,
+          "decapUs": 205.25,
+          "encapOverHybrid768": 1.2172944068883937,
+          "encapOverX25519": 2.5694792455427824,
+          "encapUs": 194.55,
+          "keygenUs": 132.89999999999998
+        }
+      ],
+      "publicKeyBytes": 1600
+    },
+    {
+      "ciphertextBytes": 15824,
+      "decapOverHybrid768": {
+        "median": 62.14476968724999,
+        "range": [
+          62.019346651655326,
+          62.36600302183476
+        ]
+      },
+      "decapOverX25519": {
+        "median": 189.6314316123461,
+        "range": [
+          188.6662125632884,
+          190.76519173092254
+        ]
+      },
+      "decapUs": {
+        "median": 10147.1,
+        "range": [
+          9979.3,
+          10273.75
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 62.97866767748404,
+        "range": [
+          62.88120362895475,
+          63.17020492012454
+        ]
+      },
+      "encapOverX25519": {
+        "median": 132.22030886181182,
+        "range": [
+          131.1541163682133,
+          132.53712118131165
+        ]
+      },
+      "encapUs": {
+        "median": 10117.1,
+        "range": [
+          10021.95,
+          10247.75
+        ]
+      },
+      "family": "classical + unstructured lattice",
+      "keygenUs": {
+        "median": 6585.2,
+        "range": [
+          6411.349999999999,
+          6943.3
+        ]
+      },
+      "name": "X25519 + FrodoKEM-976",
+      "perPass": [
+        {
+          "decapOverHybrid768": 62.04415813012268,
+          "decapOverX25519": 188.6662125632884,
+          "decapUs": 9979.3,
+          "encapOverHybrid768": 62.97866767748404,
+          "encapOverX25519": 132.53712118131165,
+          "encapUs": 10021.95,
+          "keygenUs": 6542.299999999999
+        },
+        {
+          "decapOverHybrid768": 62.019346651655326,
+          "decapOverX25519": 189.47187512609793,
+          "decapUs": 10147.1,
+          "encapOverHybrid768": 62.96292942437232,
+          "encapOverX25519": 132.45403599961043,
+          "encapUs": 10117.1,
+          "keygenUs": 6585.2
+        },
+        {
+          "decapOverHybrid768": 62.31397368255763,
+          "decapOverX25519": 189.6314316123461,
+          "decapUs": 10219.400000000001,
+          "encapOverHybrid768": 63.17020492012454,
+          "encapOverX25519": 131.1541163682133,
+          "encapUs": 10220.45,
+          "keygenUs": 6943.3
+        },
+        {
+          "decapOverHybrid768": 62.36600302183476,
+          "decapOverX25519": 189.91213418387332,
+          "decapUs": 10273.75,
+          "encapOverHybrid768": 63.0202148917638,
+          "encapOverX25519": 131.5073595891999,
+          "encapUs": 10247.75,
+          "keygenUs": 6718.5
+        },
+        {
+          "decapOverHybrid768": 62.14476968724999,
+          "decapOverX25519": 190.76519173092254,
+          "decapUs": 10052.0,
+          "encapOverHybrid768": 62.88120362895475,
+          "encapOverX25519": 132.22030886181182,
+          "encapUs": 10043.1,
+          "keygenUs": 6411.349999999999
+        }
+      ],
+      "publicKeyBytes": 15664
+    },
+    {
+      "ciphertextBytes": 9010,
+      "decapOverHybrid768": {
+        "median": 12.254349879641467,
+        "range": [
+          12.236680715900068,
+          12.297998494023439
+        ]
+      },
+      "decapOverX25519": {
+        "median": 37.379111836890004,
+        "range": [
+          37.18969095940959,
+          37.47083225304641
+        ]
+      },
+      "decapUs": {
+        "median": 1989.4,
+        "range": [
+          1969.85,
+          2018.75
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 8.395073849679004,
+        "range": [
+          8.364806793389764,
+          8.41816982582871
+        ]
+      },
+      "encapOverX25519": {
+        "median": 17.685083474127318,
+        "range": [
+          17.451276754059613,
+          17.815895409941753
+        ]
+      },
+      "encapUs": {
+        "median": 1357.3,
+        "range": [
+          1344.75,
+          1370.25
+        ]
+      },
+      "family": "classical + codes",
+      "keygenUs": {
+        "median": 641.5,
+        "range": [
+          635.65,
+          711.5
+        ]
+      },
+      "name": "X25519 + HQC-192",
+      "perPass": [
+        {
+          "decapOverHybrid768": 12.236680715900068,
+          "decapOverX25519": 37.18969095940959,
+          "decapUs": 1969.85,
+          "encapOverHybrid768": 8.395073849679004,
+          "encapOverX25519": 17.815895409941753,
+          "encapUs": 1344.75,
+          "keygenUs": 635.65
+        },
+        {
+          "decapOverHybrid768": 12.240235911424769,
+          "decapOverX25519": 37.2505306223898,
+          "decapUs": 1989.4,
+          "encapOverHybrid768": 8.384859330694194,
+          "encapOverX25519": 17.685083474127318,
+          "encapUs": 1357.3,
+          "keygenUs": 640.5999999999999
+        },
+        {
+          "decapOverHybrid768": 12.254349879641467,
+          "decapOverX25519": 37.47083225304641,
+          "decapUs": 2016.35,
+          "encapOverHybrid768": 8.364806793389764,
+          "encapOverX25519": 17.451276754059613,
+          "encapUs": 1363.3,
+          "keygenUs": 711.5
+        },
+        {
+          "decapOverHybrid768": 12.297998494023439,
+          "decapOverX25519": 37.379111836890004,
+          "decapUs": 2018.75,
+          "encapOverHybrid768": 8.41816982582871,
+          "encapOverX25519": 17.60015008389991,
+          "encapUs": 1370.25,
+          "keygenUs": 692.95
+        },
+        {
+          "decapOverHybrid768": 12.281962660267071,
+          "decapOverX25519": 37.422749543192424,
+          "decapUs": 1977.05,
+          "encapOverHybrid768": 8.418015121080717,
+          "encapOverX25519": 17.70863864754527,
+          "encapUs": 1353.9,
+          "keygenUs": 641.5
+        }
+      ],
+      "publicKeyBytes": 4546
+    },
+    {
+      "ciphertextBytes": 188,
+      "decapOverHybrid768": {
+        "median": 176.92501429422515,
+        "range": [
+          176.5965157911569,
+          177.3522534013606
+        ]
+      },
+      "decapOverX25519": {
+        "median": 538.9563638346604,
+        "range": [
+          536.259069716617,
+          540.1088111022073
+        ]
+      },
+      "decapUs": {
+        "median": 28507.1,
+        "range": [
+          28392.05,
+          29152.65
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 0.8905419534721617,
+        "range": [
+          0.8845214676687814,
+          0.8968792965588024
+        ]
+      },
+      "encapOverX25519": {
+        "median": 1.8589535058305389,
+        "range": [
+          1.8504500404530746,
+          1.8709096134931194
+        ]
+      },
+      "encapUs": {
+        "median": 144.64999999999998,
+        "range": [
+          143.95,
+          147.14999999999998
+        ]
+      },
+      "family": "classical + codes",
+      "keygenUs": {
+        "median": 198150.95,
+        "range": [
+          195326.7,
+          218657.05
+        ]
+      },
+      "name": "X25519 + McEliece-460896f",
+      "perPass": [
+        {
+          "decapOverHybrid768": 176.92501429422515,
+          "decapOverX25519": 537.7709242884775,
+          "decapUs": 28392.05,
+          "encapOverHybrid768": 0.8874900278606233,
+          "encapOverX25519": 1.8575107014863077,
+          "encapUs": 144.0,
+          "keygenUs": 195326.7
+        },
+        {
+          "decapOverHybrid768": 176.5965157911569,
+          "decapOverX25519": 539.5677543397055,
+          "decapUs": 28711.899999999998,
+          "encapOverHybrid768": 0.8845214676687814,
+          "encapOverX25519": 1.8589535058305389,
+          "encapUs": 143.95,
+          "keygenUs": 197629.3
+        },
+        {
+          "decapOverHybrid768": 176.64599772483228,
+          "decapOverX25519": 536.259069716617,
+          "decapUs": 28501.85,
+          "encapOverHybrid768": 0.8905419534721617,
+          "encapOverX25519": 1.8504500404530746,
+          "encapUs": 145.5,
+          "keygenUs": 210662.5
+        },
+        {
+          "decapOverHybrid768": 177.3522534013606,
+          "decapOverX25519": 540.1088111022073,
+          "decapUs": 29152.65,
+          "encapOverHybrid768": 0.8968792965588024,
+          "encapOverX25519": 1.8627213842196473,
+          "encapUs": 147.14999999999998,
+          "keygenUs": 218657.05
+        },
+        {
+          "decapOverHybrid768": 177.0107739533113,
+          "decapOverX25519": 538.9563638346604,
+          "decapUs": 28507.1,
+          "encapOverHybrid768": 0.8942151928028002,
+          "encapOverX25519": 1.8709096134931194,
+          "encapUs": 144.64999999999998,
+          "keygenUs": 198150.95
+        }
+      ],
+      "publicKeyBytes": 524192
+    },
+    {
+      "ciphertextBytes": 10098,
+      "decapOverHybrid768": {
+        "median": 12.94922824599783,
+        "range": [
+          12.933394450480385,
+          12.972468379253394
+        ]
+      },
+      "decapOverX25519": {
+        "median": 39.45905267733228,
+        "range": [
+          39.25420694243338,
+          39.82167199488491
+        ]
+      },
+      "decapUs": {
+        "median": 2089.2,
+        "range": [
+          2080.8,
+          2132.6
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 8.890502133906601,
+        "range": [
+          8.86688684560123,
+          8.927473680384571
+        ]
+      },
+      "encapOverX25519": {
+        "median": 18.742496748386465,
+        "range": [
+          18.427374422433115,
+          18.827203160170598
+        ]
+      },
+      "encapUs": {
+        "median": 1421.0,
+        "range": [
+          1416.65,
+          1451.9
+        ]
+      },
+      "family": "classical + module lattice + codes",
+      "keygenUs": {
+        "median": 732.0,
+        "range": [
+          716.4499999999999,
+          834.2
+        ]
+      },
+      "name": "X25519 + ML-KEM-768 + HQC-192",
+      "perPass": [
+        {
+          "decapOverHybrid768": 12.933394450480385,
+          "decapOverX25519": 39.25420694243338,
+          "decapUs": 2080.8,
+          "encapOverHybrid768": 8.886094697117333,
+          "encapOverX25519": 18.827203160170598,
+          "encapUs": 1419.6,
+          "keygenUs": 732.0
+        },
+        {
+          "decapOverHybrid768": 12.94922824599783,
+          "decapOverX25519": 39.510949630173,
+          "decapUs": 2123.95,
+          "encapOverHybrid768": 8.911250404063654,
+          "encapOverX25519": 18.742496748386465,
+          "encapUs": 1437.1,
+          "keygenUs": 716.4499999999999
+        },
+        {
+          "decapOverHybrid768": 12.966818534132372,
+          "decapOverX25519": 39.286254817870905,
+          "decapUs": 2089.2,
+          "encapOverHybrid768": 8.86688684560123,
+          "encapOverX25519": 18.427374422433115,
+          "encapUs": 1421.0,
+          "keygenUs": 739.0999999999999
+        },
+        {
+          "decapOverHybrid768": 12.972468379253394,
+          "decapOverX25519": 39.82167199488491,
+          "decapUs": 2132.6,
+          "encapOverHybrid768": 8.927473680384571,
+          "encapOverX25519": 18.798939716312056,
+          "encapUs": 1451.9,
+          "keygenUs": 834.2
+        },
+        {
+          "decapOverHybrid768": 12.939617367245186,
+          "decapOverX25519": 39.45905267733228,
+          "decapUs": 2082.45,
+          "encapOverHybrid768": 8.890502133906601,
+          "encapOverX25519": 18.718547955687974,
+          "encapUs": 1416.65,
+          "keygenUs": 722.9000000000001
+        }
+      ],
+      "publicKeyBytes": 5730
+    },
+    {
+      "ciphertextBytes": 1276,
+      "decapOverHybrid768": {
+        "median": 177.40399118536362,
+        "range": [
+          177.26501131758434,
+          177.91995394863682
+        ]
+      },
+      "decapOverX25519": {
+        "median": 540.22502090377,
+        "range": [
+          538.7139033264034,
+          541.1538847649347
+        ]
+      },
+      "decapUs": {
+        "median": 28613.199999999997,
+        "range": [
+          28531.6,
+          29036.1
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 1.4380335198187861,
+        "range": [
+          1.4309194635138573,
+          1.4449460459694476
+        ]
+      },
+      "encapOverX25519": {
+        "median": 3.0138879292475647,
+        "range": [
+          2.9783931072695804,
+          3.027021310734133
+        ]
+      },
+      "encapUs": {
+        "median": 232.0,
+        "range": [
+          230.05,
+          236.35000000000002
+        ]
+      },
+      "family": "classical + module lattice + codes",
+      "keygenUs": {
+        "median": 203055.1,
+        "range": [
+          195530.55000000002,
+          222952.65000000002
+        ]
+      },
+      "name": "X25519 + ML-KEM-768 + McEliece-460896f",
+      "perPass": [
+        {
+          "decapOverHybrid768": 177.26501131758434,
+          "decapOverX25519": 539.5096977685718,
+          "decapUs": 28531.6,
+          "encapOverHybrid768": 1.434067070069644,
+          "encapOverX25519": 3.014384381587164,
+          "encapUs": 231.95,
+          "keygenUs": 195530.55000000002
+        },
+        {
+          "decapOverHybrid768": 177.40399118536362,
+          "decapOverX25519": 541.1538847649347,
+          "decapUs": 28783.550000000003,
+          "encapOverHybrid768": 1.4449460459694476,
+          "encapOverX25519": 3.027021310734133,
+          "encapUs": 234.55,
+          "keygenUs": 203055.1
+        },
+        {
+          "decapOverHybrid768": 177.3542218875866,
+          "decapOverX25519": 538.7139033264034,
+          "decapUs": 28613.199999999997,
+          "encapOverHybrid768": 1.4411910413637923,
+          "encapOverX25519": 2.9783931072695804,
+          "encapUs": 232.0,
+          "keygenUs": 204604.75
+        },
+        {
+          "decapOverHybrid768": 177.91995394863682,
+          "decapOverX25519": 540.8606403013183,
+          "decapUs": 29036.1,
+          "encapOverHybrid768": 1.4380335198187861,
+          "encapOverX25519": 3.0138879292475647,
+          "encapUs": 236.35000000000002,
+          "keygenUs": 222952.65000000002
+        },
+        {
+          "decapOverHybrid768": 177.40408903902585,
+          "decapOverX25519": 540.22502090377,
+          "decapUs": 28541.35,
+          "encapOverHybrid768": 1.4309194635138573,
+          "encapOverX25519": 3.00490616831181,
+          "encapUs": 230.05,
+          "keygenUs": 201920.0
+        }
+      ],
+      "publicKeyBytes": 525376
+    },
+    {
+      "ciphertextBytes": 16912,
+      "decapOverHybrid768": {
+        "median": 62.88895833333334,
+        "range": [
+          62.65196039801623,
+          62.92890093829033
+        ]
+      },
+      "decapOverX25519": {
+        "median": 190.78455882352944,
+        "range": [
+          190.2870653065592,
+          190.94774167698696
+        ]
+      },
+      "decapUs": {
+        "median": 10199.3,
+        "range": [
+          10098.85,
+          10334.5
+        ]
+      },
+      "encapOverHybrid768": {
+        "median": 63.43541544678379,
+        "range": [
+          63.3409576815225,
+          63.82812833617041
+        ]
+      },
+      "encapOverX25519": {
+        "median": 134.22246521504866,
+        "range": [
+          133.8996899894584,
+          134.70764532779037
+        ]
+      },
+      "encapUs": {
+        "median": 10243.15,
+        "range": [
+          10089.95,
+          10354.55
+        ]
+      },
+      "family": "classical + module lattice + unstructured lattice",
+      "keygenUs": {
+        "median": 6666.55,
+        "range": [
+          6472.55,
+          7107.35
+        ]
+      },
+      "name": "X25519 + ML-KEM-768 + FrodoKEM-976",
+      "perPass": [
+        {
+          "decapOverHybrid768": 62.7057924103151,
+          "decapOverX25519": 190.44625982818872,
+          "decapUs": 10098.85,
+          "encapOverHybrid768": 63.428303726846586,
+          "encapOverX25519": 134.22246521504866,
+          "encapUs": 10089.95,
+          "keygenUs": 6472.55
+        },
+        {
+          "decapOverHybrid768": 62.92890093829033,
+          "decapOverX25519": 190.838076649007,
+          "decapUs": 10276.099999999999,
+          "encapOverHybrid768": 63.82812833617041,
+          "encapOverX25519": 134.70764532779037,
+          "encapUs": 10321.35,
+          "keygenUs": 6845.55
+        },
+        {
+          "decapOverHybrid768": 62.88895833333334,
+          "decapOverX25519": 190.94774167698696,
+          "decapUs": 10199.3,
+          "encapOverHybrid768": 63.793080375034705,
+          "encapOverX25519": 133.8996899894584,
+          "encapUs": 10243.15,
+          "keygenUs": 6657.8
+        },
+        {
+          "decapOverHybrid768": 62.92083927218563,
+          "decapOverX25519": 190.78455882352944,
+          "decapUs": 10334.5,
+          "encapOverHybrid768": 63.43541544678379,
+          "encapOverX25519": 134.2653335436786,
+          "encapUs": 10354.55,
+          "keygenUs": 7107.35
+        },
+        {
+          "decapOverHybrid768": 62.65196039801623,
+          "decapOverX25519": 190.2870653065592,
+          "decapUs": 10123.75,
+          "encapOverHybrid768": 63.3409576815225,
+          "encapOverX25519": 134.04587272807817,
+          "encapUs": 10116.45,
+          "keygenUs": 6666.55
+        }
+      ],
+      "publicKeyBytes": 16848
+    }
+  ],
+  "iterations": 200,
+  "keygenEvery": 20,
+  "passes": 5
+}

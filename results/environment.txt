@@ -1,0 +1,12 @@
+rustc 1.95.0 (59807616e 2026-04-14)
+├── classic-mceliece-rust v3.1.0
+├── frodo-kem v0.1.0
+├── getrandom v0.4.3
+├── hqc-kem v0.1.0-rc.0
+├── ml-kem v0.3.4
+├── rand v0.8.8
+├── rand v0.10.4
+├── serde_json v1.0.154
+├── sha3 v0.10.9
+├── x-wing v0.1.1
+└── x25519-dalek v2.0.1
